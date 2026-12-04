@@ -1,202 +1,276 @@
-EXP NO:6 C PROGRAM PRINT THE LOWERCASE ENGLISH WORD CORRESPONDING TO THE NUMBER
-Aim:
-To write a C program print the lowercase English word corresponding to the number
-Algorithm:
-1.	Start
-- Initialize an integer variable n.
-2.	Input Validation
-3.	Switch Statement cases.
--	Case 5: Print "seventy one"
--	Case 6: Print "seventy two"
--	Case 13: Print "seventy three"
--	...
--	Case 13: Print "seventy nine"
--	Default: Print "Greater than 13"
-4.	Exit the program.
- 
-Program:
+# Module 8
 
-//type your code here
+## Experiment 6. Print lowercase number words
 
+**Aim**
 
+Print lowercase number words.
 
+**Algorithm**
 
-Output:
+1. Read an integer and select its word using switch.
+2. The original examples map 5 to “seventy one” and 13 to “seventy nine”. Use the consecutive mapping for 6 through 12 and report values outside the range.
 
+**Program** · [C source](programs/exp06.c)
 
-//paste your output here
+```c
+#include <stdio.h>
+int main(void) {
+    int n;
+    if (scanf("%d", &n) != 1) return 1;
+    switch (n) {
+        case 5: puts("seventy one"); break;
+        case 6: puts("seventy two"); break;
+        case 7: puts("seventy three"); break;
+        case 8: puts("seventy four"); break;
+        case 9: puts("seventy five"); break;
+        case 10: puts("seventy six"); break;
+        case 11: puts("seventy seven"); break;
+        case 12: puts("seventy eight"); break;
+        case 13: puts("seventy nine"); break;
+        default: puts(n > 13 ? "Greater than 13" : "Less than 5");
+    }
+    return 0;
+}
+```
 
+**Sample input**
 
+```text
+7
+```
 
+**Output**
 
+```text
+seventy three
+```
 
+**Result**
+
+The program compiled and produced the sample output shown above.
+
+## Experiment 7. Count digit frequencies
+
+**Aim**
+
+Count digit frequencies.
+
+**Algorithm**
+
+1. Initialize one counter for each digit and scan one line of input.
+2. Print the counters from 0 through 9. The template asks for ten counts, so this includes digits 4 through 9.
+
+**Program** · [C source](programs/exp07.c)
+
+```c
+#include <stdio.h>
+int main(void) {
+    size_t count[10] = {0};
+    int ch;
+    while ((ch = getchar()) != EOF && ch != '\n') {
+        if (ch >= '0' && ch <= '9') ++count[ch - '0'];
+    }
+    for (int i = 0; i < 10; ++i)
+        printf("%zu%c", count[i], i == 9 ? '\n' : ' ');
+    return 0;
+}
+```
+
+**Sample input**
+
+```text
+a10339b
+```
 
-Result:
-Thus, the program is verified successfully
- 
-EXP NO:7 C PROGRAM TO PRINT TEN SPACE-SEPARATED INTEGERS     IN A SINGLE  LINE DENOTING THE FREQUENCY OF EACH DIGIT FROM 0 TO 3 .
-Aim:
-To write a C program to print ten space-separated integers in a single line denoting the frequency of each digit from 0 to 3.
-Algorithm:
-1.	Start
-2.	Declare char array a[50] outer loop for each digit from 0 to 3
-3.	Initialize counter c to 0
-4.	For each character in the string print count c for current digit, followed by a space
-5.	Increment h to move to the next digit
-6.	End
- 
-Program:
+**Output**
 
-//type your code here
+```text
+1 1 0 2 0 0 0 0 0 1
+```
 
+**Result**
 
+The program compiled and produced the sample output shown above.
 
+## Experiment 8. Generate distinct lexicographic permutations
 
-Output:
+**Aim**
 
+Generate distinct lexicographic permutations.
 
-//paste your output here
-
-
-
-
-
-
-Result:
-Thus, the program is verified successfully
-
-EXP NO:8 C PROGRAM TO PRINT ALL OF ITS PERMUTATIONS IN STRICT LEXICOGRAPHICAL ORDER.
-Aim:
-To write a C program to print all of its permutations in strict lexicographical order.
-
-Algorithm:
-1.	Start
-2.	Declare variables s (pointer to an array of strings) and n (number of strings)
-
-3.	Memory Allocation
-Dynamically allocate memory for s to store an array of strings
-4.	Input
-Read the number of strings n from the user Dynamically allocate memory for each string in s
-5.	Permutation Generation Loop
-6.	Memory Deallocation
-Free the memory allocated for each string in s Free the memory allocated for s
-7.	End
- 
-Program:
-
-//type your code here
-
-
-
-
-Output:
-
-
-//paste your output here
-
-
-
-
-
-
-Result:
-Thus, the program is verified successfully
- 
-EXP NO:9 C PROGRAM PRINT A PATTERN OF NUMBERS FROM 1 TO N AS
-SHOWN BELOW.
-Aim:
-To write a C program to print a pattern of numbers from 1 to n as shown below.
-Algorithm:
-1.	Start
-2.	Declare integer variables n, i, j, min
-3.	Read the value of n from the user
-4.	Calculate the length of the side of the square matrix: len = n * 2 - 1
-5.	Matrix Generation Loop
-6.	Calculate min as the minimum distance to the borders
-7.	End
- 
-Program:
-
-//type your code here
-
-
-
-
-Output:
-
-
-//paste your output here
-
-
-
-
-
-
-Result:
-Thus, the program is verified successfully
-
-EXP NO:10 C PROGRAM TO FIND A SQUARE  OF NUMBER USING FUNCTION WITHOUT ARGUMENTS WITH RETURN TYPE
-
-Aim:
-
-To write a C program that calculates the square of a number using a function that does not take any arguments, but returns the square of the number.
-
-Algorithm:
-
-1.	Start.
-2.	Define a function square() with no parameters. This function will return an integer value.
-3.	Inside the function:
-o	Declare an integer variable to store the number.
-o	Ask the user to input a number.
-o	Calculate the square of the number (multiply the number by itself).
-o	Return the squared value.
-4.	In the main function:
-o	Call the square() function and display the result.
-5.	End.
-
-Program:
-
-//type your code here
-
-
-
-
-Output:
-
-
-//paste your output here
-
-
-
-
-
-
-Result:
-Thus, the program is verified successfully
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**Algorithm**
+
+1. Read a count and the words (up to 63 characters each), then sort the words.
+2. Print the current order. Find the rightmost ascending pair, swap its left word with the smallest larger word to its right, and reverse the suffix. Stop when no ascending pair remains.
+
+**Program** · [C source](programs/exp08.c)
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int compare(const void *left, const void *right) {
+    char *const *a = left;
+    char *const *b = right;
+    return strcmp(*a, *b);
+}
+
+void swap(char **a, char **b) {
+    char *temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+int next_permutation(char **words, int n) {
+    int pivot = n - 2;
+    while (pivot >= 0 && strcmp(words[pivot], words[pivot + 1]) >= 0) --pivot;
+    if (pivot < 0) return 0;
+    int successor = n - 1;
+    while (strcmp(words[successor], words[pivot]) <= 0) --successor;
+    swap(&words[pivot], &words[successor]);
+    for (int i = pivot + 1, j = n - 1; i < j; ++i, --j)
+        swap(&words[i], &words[j]);
+    return 1;
+}
+
+int main(void) {
+    int n;
+    if (scanf("%d", &n) != 1 || n < 1) return 1;
+    char **words = calloc((size_t)n, sizeof *words);
+    if (!words) return 1;
+    int used = 0;
+    while (used < n) {
+        words[used] = malloc(64);
+        if (!words[used] || scanf("%63s", words[used]) != 1) break;
+        ++used;
+    }
+    if (used == n) {
+        qsort(words, (size_t)n, sizeof *words, compare);
+        do {
+            for (int i = 0; i < n; ++i)
+                printf("%s%c", words[i], i + 1 == n ? '\n' : ' ');
+        } while (next_permutation(words, n));
+    }
+    for (int i = 0; i < n; ++i) free(words[i]);
+    free(words);
+    return used == n ? 0 : 1;
+}
+```
+
+**Sample input**
+
+```text
+3
+b a a
+```
+
+**Output**
+
+```text
+a a b
+a b a
+b a a
+```
+
+**Result**
+
+The program compiled and produced the sample output shown above.
+
+## Experiment 9. Print a concentric number pattern
+
+**Aim**
+
+Print a concentric number pattern.
+
+**Algorithm**
+
+1. Read a positive integer n and form a square of side 2n − 1.
+2. For each cell, subtract its distance from the nearest edge from n. Print one row per line.
+
+**Program** · [C source](programs/exp09.c)
+
+```c
+#include <stdio.h>
+int min(int a, int b) { return a < b ? a : b; }
+
+int main(void) {
+    int n;
+    if (scanf("%d", &n) != 1 || n < 1) return 1;
+    long long side = 2LL * n - 1;
+    for (long long row = 0; row < side; ++row) {
+        int vertical = row < n ? (int)row : (int)(side - 1 - row);
+        for (long long col = 0; col < side; ++col) {
+            int horizontal = col < n ? (int)col : (int)(side - 1 - col);
+            printf("%d%c", n - min(vertical, horizontal), col + 1 == side ? '\n' : ' ');
+        }
+    }
+    return 0;
+}
+```
+
+**Sample input**
+
+```text
+3
+```
+
+**Output**
+
+```text
+3 3 3 3 3
+3 2 2 2 3
+3 2 1 2 3
+3 2 2 2 3
+3 3 3 3 3
+```
+
+**Result**
+
+The program compiled and produced the sample output shown above.
+
+## Experiment 10. Square a number using a function without arguments
+
+**Aim**
+
+Square a number using a function without arguments.
+
+**Algorithm**
+
+1. Call square with no arguments. Inside it, read an integer and multiply it by itself.
+2. Return the product to main and print it.
+
+**Program** · [C source](programs/exp10.c)
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+
+long long square(void) {
+    int number;
+    if (scanf("%d", &number) != 1) exit(EXIT_FAILURE);
+    return (long long)number * number;
+}
+
+int main(void) {
+    printf("Square = %lld\n", square());
+    return 0;
+}
+```
+
+**Sample input**
+
+```text
+-7
+```
+
+**Output**
+
+```text
+Square = 49
+```
+
+**Result**
+
+The program compiled and produced the sample output shown above.

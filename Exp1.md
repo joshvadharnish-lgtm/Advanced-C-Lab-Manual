@@ -1,28 +1,58 @@
-EXP NO:1 C PROGRAM FOR ARRAY OF STRUCTURE TO CHECK ELIGIBILITY FOR THE VACCINE.
+# Experiment 1. Vaccine eligibility using an array of structures
 
-Aim:
-To write a C program for array of structure to check eligibility for the vaccine person age above 6 years of age.
+**Aim**
 
-Algorithm:
-1.	Declare structure eligible with age (integer) and n (character array)
-2.	Declare variable e of type eligible
-3.	Input age and name using scanf, store in e
-4.	If e.age <= 6
--	Print "Vaccine Eligibility: No"
-Else
--	Print "Vaccine Eligibility: Yes"
-5.	Print details (e.age, e.n)
-6.	Return 0
- 
-Program:
+Vaccine eligibility using an array of structures.
 
-// Type your code here
+**Algorithm**
 
+1. Read the count, then each person's age and first name into an array of structures.
+2. Print the stored details. For this exercise, print Yes when the age is greater than six and No otherwise.
 
-Output:
+**Program** · [C source](programs/exp01.c)
 
-// paste the output screenshot
+```c
+#include <stdio.h>
+struct Eligible {
+    int age;
+    char name[64];
+};
 
+int main(void) {
+    struct Eligible people[100];
+    int count;
+    puts("Enter count (1-100), then age and first name for each person.");
+    if (scanf("%d", &count) != 1 || count < 1 || count > 100) return 1;
+    for (int i = 0; i < count; ++i) {
+        if (scanf("%d %63s", &people[i].age, people[i].name) != 2 ||
+            people[i].age < 0) return 1;
+    }
+    for (int i = 0; i < count; ++i) {
+        printf("%s, age %d - Vaccine Eligibility: %s\n", people[i].name,
+               people[i].age, people[i].age > 6 ? "Yes" : "No");
+    }
+    return 0;
+}
+```
 
-Result:
-Thus, the program is verified successfully.
+**Sample input**
+
+```text
+2
+6 Ravi
+7 Priya
+```
+
+**Output**
+
+```text
+Enter count (1-100), then age and first name for each person.
+Ravi, age 6 - Vaccine Eligibility: No
+Priya, age 7 - Vaccine Eligibility: Yes
+```
+
+![Program output for experiment 1](outputs/exp01.png)
+
+**Result**
+
+The program compiled and produced the sample output shown above.

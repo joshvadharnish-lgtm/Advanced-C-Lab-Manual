@@ -1,30 +1,51 @@
-EXP NO:2 C PROGRAM FOR PASSING STRUCTURES AS FUNCTION ARGUMENTS AND RETURNING A STRUCTURE FROM A FUNCTION
-Aim:
-To write a C program for passing structure as function and returning a structure from a function
+# Experiment 2. Pass and return a structure
 
-Algorithm:
-1.	Define structure numbers with members a and b.
-2.	Declare variable n of type numbers.
-3.	Prompt the user to enter values for a and b.
-4.	Input values for a and b into n using scanf.
-5.	Call the add function with n as an argument.
-6.	Print the result returned by the add function.
-7.	Return 0
- 
-Program:
+**Aim**
 
-//type your code here
+Pass and return a structure.
 
+**Algorithm**
 
+1. Read two integers into a Numbers structure and pass it by value to add.
+2. Return a Result structure containing their sum and print its sum member.
 
+**Program** · [C source](programs/exp02.c)
 
-Output:
+```c
+#include <stdio.h>
+struct Numbers { int a, b; };
+struct Result { long long sum; };
 
-//paste your output screenshots here
+struct Result add(struct Numbers numbers) {
+    struct Result result = { (long long)numbers.a + numbers.b };
+    return result;
+}
 
+int main(void) {
+    struct Numbers numbers;
+    puts("Enter two integers.");
+    if (scanf("%d%d", &numbers.a, &numbers.b) != 2) return 1;
+    struct Result result = add(numbers);
+    printf("Sum = %lld\n", result.sum);
+    return 0;
+}
+```
 
+**Sample input**
 
+```text
+14 8
+```
 
+**Output**
 
-Result:
-Thus, the program is verified successfully
+```text
+Enter two integers.
+Sum = 22
+```
+
+![Program output for experiment 2](outputs/exp02.png)
+
+**Result**
+
+The program compiled and produced the sample output shown above.

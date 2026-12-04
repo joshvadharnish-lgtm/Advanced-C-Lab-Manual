@@ -1,132 +1,340 @@
-EXP NO:11 C PROGRAM TO DISPLAY STACK ELEMENTS USING AN ARRAY.
+# Module 9
 
-Aim:
-To write a C program to display stack elements using an array.
-Algorithm:
-1.	Include Necessary Header Files
-2.	Declare Global Variables
-3.	Define the Display Function
-4.	Main Function (or Other Relevant Code)
-5.	Initialize the stack and top as needed.
-6.	Perform stack operations (push, pop, etc.).
-7.	Use the display function to visualize the stack's contents
- 
-Program:
+## Experiment 11. Display an array stack
 
-//type your code here
+**Aim**
 
-Output:
+Display an array stack.
 
-//paste your output here
+**Algorithm**
 
+1. Read a count followed by integers and push them onto a five-element stack.
+2. Display entries from top to bottom. Report an empty stack or a push beyond capacity.
 
+**Program** · [C source](programs/exp11.c)
 
-Result:
-Thus, the program to display stack elements using an array is verified successfully.
- 
+```c
+#include <stdio.h>
+#define CAPACITY 5
 
-EXP NO:12  PROGRAM TO PUSH THE GIVEN ELEMENT IN TO A STACK USING ARRAY.
-Aim:
-To create a C program to push the given element in to a stack using array.
-Algorithm:
-1.	Declare global variables for the stack size, top index, and the stack itself.
-2.	Define the push function to add a floating-point number to the stack.
-3.	Initialize the stack size, top index, and the stack itself.
-4.	Call the push function as needed.
- 
-Program:
+int stack[CAPACITY];
+int top = -1;
 
-//type your code here
+int push(int value) {
+    if (top == CAPACITY - 1) return 0;
+    stack[++top] = value;
+    return 1;
+}
 
-Output:
+void display(void) {
+    if (top == -1) { puts("Stack is empty."); return; }
+    for (int i = top; i >= 0; --i)
+        printf("%d%c", stack[i], i == 0 ? '\n' : ' ');
+}
 
-//paste your output here
+int main(void) {
+    int count;
+    if (scanf("%d", &count) != 1 || count < 0) return 1;
+    for (int i = 0; i < count; ++i) {
+        int value;
+        if (scanf("%d", &value) != 1) return 1;
+        if (!push(value)) puts("Stack is full.");
+    }
+    display();
+    return 0;
+}
+```
 
+**Sample input**
 
+```text
+3
+10 20 30
+```
 
+**Output**
 
-Result:
-Thus, the program to push the given element in to a stack using array is verified successfully
+```text
+30 20 10
+```
 
+**Result**
 
- 
-EXP NO:13 C PROGRAM TO DISPLAY QUEUE ELEMENTS USING ARRAY.
-Aim:
-To write a C program to display queue elements using array
+The program compiled and produced the sample output shown above.
 
-Algorithm:
-1.	Declare global variables for the queue, rear, front, and iteration.
-2.	Define the display function to print the elements of the queue.
-3.	Initialize the queue, rear, and front as needed.
-4.	Call the display function and perform other queue operations as needed.
- 
-Program:
+## Experiment 12. Push floating-point values onto an array stack
 
-//type your code here
+**Aim**
 
-Output:
+Push floating-point values onto an array stack.
 
-//paste your output here
+**Algorithm**
 
+1. Start with top equal to −1. For each input value, check for space before increasing top and storing the value.
+2. Display the resulting stack from the most recent push to the oldest.
 
-Result:
-Thus, the program to display queue elements using array is verified successfully.
+**Program** · [C source](programs/exp12.c)
 
+```c
+#include <stdio.h>
+#define CAPACITY 5
 
- 
-EXP NO:14 C PROGRAM TO INSERT ELEMENTS IN QUEUE USING ARRAY.
-Aim:
-To write a C program to insert elements in queue using array.
+float stack[CAPACITY];
+int top = -1;
 
-Algorithm:
-1.	Declare global variables for the size, rear, front, and the queue itself.
-2.	Define the enqueue function to add a float to the queue.
-3.	Initialize the rear, front, and size of the queue as needed.
-4.	Call the enqueue function as needed.
+int push(float value) {
+    if (top == CAPACITY - 1) return 0;
+    stack[++top] = value;
+    return 1;
+}
 
-Program:
+void display(void) {
+    if (top == -1) { puts("Stack is empty."); return; }
+    for (int i = top; i >= 0; --i)
+        printf("%.2f%c", stack[i], i == 0 ? '\n' : ' ');
+}
 
-//type your code here
+int main(void) {
+    int count;
+    if (scanf("%d", &count) != 1 || count < 0) return 1;
+    for (int i = 0; i < count; ++i) {
+        float value;
+        if (scanf("%f", &value) != 1) return 1;
+        if (!push(value)) puts("Stack is full.");
+    }
+    display();
+    return 0;
+}
+```
 
-Output:
+**Sample input**
 
-//paste your output here
+```text
+3
+1.5 2.75 4
+```
 
-Result:
-Thus, the program to insert elements in queue using array is verified successfully.
+**Output**
 
+```text
+4.00 2.75 1.50
+```
 
+**Result**
 
- 
-EXP NO:15 C FUNCTION TO DELETE ELEMENTS IN QUEUE USING ARRAY
+The program compiled and produced the sample output shown above.
 
+## Experiment 13. Display an array queue
 
+**Aim**
 
-Aim:
+Display an array queue.
 
-To create a function in C that deletes an element from a queue implemented using an array.
+**Algorithm**
 
-Algorithm:
+1. Read a count followed by integers. Insert each value at the rear of a five-element circular array.
+2. Walk from front to rear and print the elements in arrival order.
 
-1.	Check if the Queue is Empty
-o	If the front pointer is -1, it means the queue is empty, and there are no elements to delete. Print a message indicating that the queue is empty.
-2.	Delete the Front Element
-o	If the queue is not empty, the element at the front index is deleted.
-o	Increment the front pointer by 1 to remove the element and point to the next element in the queue.
-3.	Check if the Queue Becomes Empty After Deletion:
-o	After deletion, check if the front pointer has passed the rear pointer (front > rear). If this is true, reset both front and rear to -1, indicating that the queue is now empty.
-4.	End the Function.
+**Program** · [C source](programs/exp13.c)
 
+```c
+#include <stdio.h>
+#define CAPACITY 5
 
+int queue[CAPACITY];
+int front = -1, rear = -1;
 
-Program:
+int enqueue(int value) {
+    if ((rear + 1) % CAPACITY == front) return 0;
+    if (front == -1) front = 0;
+    rear = (rear + 1) % CAPACITY;
+    queue[rear] = value;
+    return 1;
+}
 
-//type your code here
+void display(void) {
+    if (front == -1) { puts("Queue is empty."); return; }
+    int i = front;
+    for (;;) {
+        printf("%d%c", queue[i], i == rear ? '\n' : ' ');
+        if (i == rear) break;
+        i = (i + 1) % CAPACITY;
+    }
+}
 
-Output:
+int main(void) {
+    int count;
+    if (scanf("%d", &count) != 1 || count < 0) return 1;
+    for (int i = 0; i < count; ++i) {
+        int value;
+        if (scanf("%d", &value) != 1) return 1;
+        if (!enqueue(value)) puts("Queue is full.");
+    }
+    display();
+    return 0;
+}
+```
 
-//paste your output here
+**Sample input**
 
+```text
+3
+10 20 30
+```
 
-Result:
-Thus, the function that deletes an element from a queue implemented using an array is verified successfully.
+**Output**
+
+```text
+10 20 30
+```
+
+**Result**
+
+The program compiled and produced the sample output shown above.
+
+## Experiment 14. Insert floating-point values into an array queue
+
+**Aim**
+
+Insert floating-point values into an array queue.
+
+**Algorithm**
+
+1. Read a count followed by floating-point values. For each value, check capacity and advance rear circularly.
+2. Set front on the first insertion and display the final queue in arrival order.
+
+**Program** · [C source](programs/exp14.c)
+
+```c
+#include <stdio.h>
+#define CAPACITY 5
+
+float queue[CAPACITY];
+int front = -1, rear = -1;
+
+int enqueue(float value) {
+    if ((rear + 1) % CAPACITY == front) return 0;
+    if (front == -1) front = 0;
+    rear = (rear + 1) % CAPACITY;
+    queue[rear] = value;
+    return 1;
+}
+
+void display(void) {
+    if (front == -1) { puts("Queue is empty."); return; }
+    int i = front;
+    for (;;) {
+        printf("%.2f%c", queue[i], i == rear ? '\n' : ' ');
+        if (i == rear) break;
+        i = (i + 1) % CAPACITY;
+    }
+}
+
+int main(void) {
+    int count;
+    if (scanf("%d", &count) != 1 || count < 0) return 1;
+    for (int i = 0; i < count; ++i) {
+        float value;
+        if (scanf("%f", &value) != 1) return 1;
+        if (!enqueue(value)) puts("Queue is full.");
+    }
+    display();
+    return 0;
+}
+```
+
+**Sample input**
+
+```text
+3
+1.5 2.75 4
+```
+
+**Output**
+
+```text
+1.50 2.75 4.00
+```
+
+**Result**
+
+The program compiled and produced the sample output shown above.
+
+## Experiment 15. Delete the front element of an array queue
+
+**Aim**
+
+Delete the front element of an array queue.
+
+**Algorithm**
+
+1. Read the count and enqueue the given integers. If the queue is nonempty, save the front value.
+2. Advance front, or reset both indices after deleting the last element. Print the deleted value and display the remaining queue.
+
+**Program** · [C source](programs/exp15.c)
+
+```c
+#include <stdio.h>
+#define CAPACITY 5
+
+int queue[CAPACITY];
+int front = -1, rear = -1;
+
+int enqueue(int value) {
+    if ((rear + 1) % CAPACITY == front) return 0;
+    if (front == -1) front = 0;
+    rear = (rear + 1) % CAPACITY;
+    queue[rear] = value;
+    return 1;
+}
+
+int dequeue(int *value) {
+    if (front == -1) return 0;
+    *value = queue[front];
+    if (front == rear) front = rear = -1;
+    else front = (front + 1) % CAPACITY;
+    return 1;
+}
+
+void display(void) {
+    if (front == -1) { puts("Queue is empty."); return; }
+    int i = front;
+    for (;;) {
+        printf("%d%c", queue[i], i == rear ? '\n' : ' ');
+        if (i == rear) break;
+        i = (i + 1) % CAPACITY;
+    }
+}
+
+int main(void) {
+    int count;
+    if (scanf("%d", &count) != 1 || count < 0) return 1;
+    for (int i = 0; i < count; ++i) {
+        int value;
+        if (scanf("%d", &value) != 1) return 1;
+        if (!enqueue(value)) puts("Queue is full.");
+    }
+    int removed;
+    if (dequeue(&removed)) printf("Deleted %d\n", removed);
+    display();
+    return 0;
+}
+```
+
+**Sample input**
+
+```text
+3
+10 20 30
+```
+
+**Output**
+
+```text
+Deleted 10
+20 30
+```
+
+**Result**
+
+The program compiled and produced the sample output shown above.

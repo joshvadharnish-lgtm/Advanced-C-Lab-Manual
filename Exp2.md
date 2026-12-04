@@ -39,12 +39,7 @@ int main(void) {
 
 **Output**
 
-```text
-Enter two integers.
-Sum = 22
-```
-
-![Program output for experiment 2](outputs/exp02.png)
+![Terminal run for experiment 2](outputs/exp02.png)
 
 **Result**
 

@@ -45,13 +45,7 @@ int main(void) {
 
 **Output**
 
-```text
-Enter count (1-100), then age and first name for each person.
-Ravi, age 6 - Vaccine Eligibility: No
-Priya, age 7 - Vaccine Eligibility: Yes
-```
-
-![Program output for experiment 1](outputs/exp01.png)
+![Terminal run for experiment 1](outputs/exp01.png)
 
 **Result**
 

@@ -72,9 +72,7 @@ int main(void) {
 
 **Output**
 
-```text
-30 20 10
-```
+![Terminal run for experiment 26](outputs/exp26.png)
 
 **Result**
 
@@ -163,10 +161,7 @@ int main(void) {
 
 **Output**
 
-```text
-Popped 30
-20 10
-```
+![Terminal run for experiment 27](outputs/exp27.png)
 
 **Result**
 
@@ -248,9 +243,7 @@ int main(void) {
 
 **Output**
 
-```text
-10 20 30
-```
+![Terminal run for experiment 28](outputs/exp28.png)
 
 **Result**
 
@@ -332,9 +325,7 @@ int main(void) {
 
 **Output**
 
-```text
-10 20 30
-```
+![Terminal run for experiment 29](outputs/exp29.png)
 
 **Result**
 
@@ -418,9 +409,7 @@ int main(void) {
 
 **Output**
 
-```text
-Front = 10
-```
+![Terminal run for experiment 30](outputs/exp30.png)
 
 **Result**
 

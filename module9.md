@@ -54,9 +54,7 @@ int main(void) {
 
 **Output**
 
-```text
-30 20 10
-```
+![Terminal run for experiment 11](outputs/exp11.png)
 
 **Result**
 
@@ -116,9 +114,7 @@ int main(void) {
 
 **Output**
 
-```text
-4.00 2.75 1.50
-```
+![Terminal run for experiment 12](outputs/exp12.png)
 
 **Result**
 
@@ -184,9 +180,7 @@ int main(void) {
 
 **Output**
 
-```text
-10 20 30
-```
+![Terminal run for experiment 13](outputs/exp13.png)
 
 **Result**
 
@@ -252,9 +246,7 @@ int main(void) {
 
 **Output**
 
-```text
-1.50 2.75 4.00
-```
+![Terminal run for experiment 14](outputs/exp14.png)
 
 **Result**
 
@@ -330,10 +322,7 @@ int main(void) {
 
 **Output**
 
-```text
-Deleted 10
-20 30
-```
+![Terminal run for experiment 15](outputs/exp15.png)
 
 **Result**
 

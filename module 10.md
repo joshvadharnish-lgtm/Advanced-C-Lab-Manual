@@ -82,9 +82,7 @@ B
 
 **Output**
 
-```text
-Found at position 2
-```
+![Terminal run for experiment 16](outputs/exp16.png)
 
 **Result**
 
@@ -166,9 +164,7 @@ A B C
 
 **Output**
 
-```text
-A B C
-```
+![Terminal run for experiment 17](outputs/exp17.png)
 
 **Result**
 
@@ -254,10 +250,7 @@ int main(void) {
 
 **Output**
 
-```text
-10 20 30
-30 20 10
-```
+![Terminal run for experiment 18](outputs/exp18.png)
 
 **Result**
 
@@ -341,9 +334,7 @@ int main(void) {
 
 **Output**
 
-```text
-10 20 30
-```
+![Terminal run for experiment 19](outputs/exp19.png)
 
 **Result**
 
@@ -445,10 +436,7 @@ int main(void) {
 
 **Output**
 
-```text
-Deleted 20
-10 30
-```
+![Terminal run for experiment 20](outputs/exp20.png)
 
 **Result**
 

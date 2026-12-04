@@ -39,9 +39,7 @@ int main(void) {
 
 **Output**
 
-```text
--2
-```
+![Terminal run for experiment 21](outputs/exp21.png)
 
 **Result**
 
@@ -91,11 +89,7 @@ int main(void) {
 
 **Output**
 
-```text
-2
-3
-3
-```
+![Terminal run for experiment 22](outputs/exp22.png)
 
 **Result**
 
@@ -189,10 +183,7 @@ int main(void) {
 
 **Output**
 
-```text
-120
-1
-```
+![Terminal run for experiment 23](outputs/exp23.png)
 
 **Result**
 
@@ -240,9 +231,7 @@ int main(void) {
 
 **Output**
 
-```text
-11
-```
+![Terminal run for experiment 24](outputs/exp24.png)
 
 **Result**
 
@@ -289,9 +278,7 @@ C labs,   are fun!
 
 **Output**
 
-```text
-Words = 4
-```
+![Terminal run for experiment 25](outputs/exp25.png)
 
 **Result**
 

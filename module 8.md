@@ -42,9 +42,7 @@ int main(void) {
 
 **Output**
 
-```text
-seventy three
-```
+![Terminal run for experiment 6](outputs/exp06.png)
 
 **Result**
 
@@ -85,9 +83,7 @@ a10339b
 
 **Output**
 
-```text
-1 1 0 2 0 0 0 0 0 1
-```
+![Terminal run for experiment 7](outputs/exp07.png)
 
 **Result**
 
@@ -168,11 +164,7 @@ b a a
 
 **Output**
 
-```text
-a a b
-a b a
-b a a
-```
+![Terminal run for experiment 8](outputs/exp08.png)
 
 **Result**
 
@@ -218,13 +210,7 @@ int main(void) {
 
 **Output**
 
-```text
-3 3 3 3 3
-3 2 2 2 3
-3 2 1 2 3
-3 2 2 2 3
-3 3 3 3 3
-```
+![Terminal run for experiment 9](outputs/exp09.png)
 
 **Result**
 
@@ -267,9 +253,7 @@ int main(void) {
 
 **Output**
 
-```text
-Square = 49
-```
+![Terminal run for experiment 10](outputs/exp10.png)
 
 **Result**
 

@@ -47,13 +47,7 @@ int main(void) {
 
 **Output**
 
-```text
-Enter count (1-100), then age and first name for each person.
-Ravi, age 6 - Vaccine Eligibility: No
-Priya, age 7 - Vaccine Eligibility: Yes
-```
-
-![Program output for experiment 1](outputs/exp01.png)
+![Terminal run for experiment 1](outputs/exp01.png)
 
 **Result**
 
@@ -100,12 +94,7 @@ int main(void) {
 
 **Output**
 
-```text
-Enter two integers.
-Sum = 22
-```
-
-![Program output for experiment 2](outputs/exp02.png)
+![Terminal run for experiment 2](outputs/exp02.png)
 
 **Result**
 
@@ -147,11 +136,7 @@ sample.txt
 
 **Output**
 
-```text
-Enter a file name (no spaces).
-Opened sample.txt for writing.
-File closed.
-```
+![Terminal run for experiment 3](outputs/exp03.png)
 
 **Result**
 
@@ -206,17 +191,7 @@ Second line
 
 **Output**
 
-```text
-Enter a file name, the line count, then the text on separate lines.
-Wrote 2 lines to notes.txt.
-```
-
-Contents of `notes.txt` after the run
-
-```text
-First line
-Second line
-```
+![Terminal run for experiment 4](outputs/exp04.png)
 
 **Result**
 
@@ -270,11 +245,7 @@ Physics 91
 
 **Output**
 
-```text
-Enter subject count, then a one-word name and marks for each.
-Maths: 88
-Physics: 91
-```
+![Terminal run for experiment 5](outputs/exp05.png)
 
 **Result**
 
